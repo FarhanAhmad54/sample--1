@@ -133,12 +133,12 @@ const menuData = {
 
 /* ─── Gallery Images ─── */
 const galleryImages = [
-  { src: "https://picsum.photos/seed/pasta-dish/600/400", alt: "Handmade pasta dishes" },
-  { src: "https://picsum.photos/seed/wood-pizza/600/400", alt: "Wood-fired pizza" },
-  { src: "https://picsum.photos/seed/italian-wine/600/400", alt: "Italian wine selection" },
-  { src: "https://picsum.photos/seed/dessert-tiramisu/600/400", alt: "Classic tiramisu" },
-  { src: "https://picsum.photos/seed/restaurant-interior/600/400", alt: "Cozy restaurant interior" },
-  { src: "https://picsum.photos/seed/fresh-salad/600/400", alt: "Fresh Italian salad" },
+  { src: "https://loremflickr.com/600/400/pasta,food", alt: "Handmade pasta dishes" },
+  { src: "https://loremflickr.com/600/400/pizza,italy", alt: "Wood-fired pizza" },
+  { src: "https://loremflickr.com/600/400/wine,italy", alt: "Italian wine selection" },
+  { src: "https://loremflickr.com/600/400/tiramisu", alt: "Classic tiramisu" },
+  { src: "https://loremflickr.com/600/400/restaurant,interior,italy", alt: "Cozy restaurant interior" },
+  { src: "https://loremflickr.com/600/400/salad,food", alt: "Fresh Italian salad" },
 ];
 
 /* ─── Animated Section Wrapper ─── */
@@ -366,7 +366,7 @@ export default function Home() {
           <div
             className="absolute inset-0 bg-cover bg-center bg-no-repeat"
             style={{
-              backgroundImage: "url('https://picsum.photos/seed/italian-rest/1920/1080')",
+              backgroundImage: "url('https://loremflickr.com/1920/1080/italian,restaurant,food')",
             }}
           />
           <div className="hero-overlay absolute inset-0" />
@@ -434,7 +434,7 @@ export default function Home() {
                 <div className="relative">
                   <div className="rounded-lg overflow-hidden shadow-2xl">
                     <img
-                      src="https://picsum.photos/seed/italian-chef/700/500"
+                      src="https://loremflickr.com/700/500/italian,chef"
                       alt="Our chef preparing authentic Italian cuisine"
                       className="w-full h-[400px] md:h-[500px] object-cover"
                     />
